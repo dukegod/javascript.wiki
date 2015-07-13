@@ -1,5 +1,7 @@
 我写个关于函数的自己的理解，也就是自己平时写东西的规范。
 
+**[代码](https://github.com/dukegod/javascript/blob/master/func1.js)**
+
 ## 函数声明（静态函数）
 
  函数声明有个特征就是函数可以**函数声明提前**
